@@ -31,7 +31,7 @@ El portal web estaba en modo mantenimiento y remitía al aviso de bienvenida de 
 
 ![La sesión SSH muestra el UID 1000](capturas/06-identidad-usuario.png)
 
-![Lectura de user.txt con la flag oculta](capturas/07-flag-usuario.png)
+![Lectura de user.txt con la flag visible](capturas/07-flag-usuario.png)
 
 ## 4. Escalada de privilegios y segunda flag
 
@@ -39,7 +39,7 @@ Al revisar los ejecutables con el bit SUID, encontré que Bash lo tenía habilit
 
 ![La salida de id muestra UID real 1000 y UID efectivo 0](capturas/08-identidad-efectiva.png)
 
-![Lectura de root.txt con la flag oculta](capturas/09-flag-root.png)
+![Lectura de root.txt con la flag visible](capturas/09-flag-root.png)
 
 ## Mitigaciones
 
